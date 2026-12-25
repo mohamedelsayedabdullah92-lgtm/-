@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">مصروفي</string>
+    <string name="notification_listener_label">مصروفي — قراءة إشعارات البنوك وإنستا باي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_expenses">المصاريف</string>
+    <string name="nav_installments">الأقساط</string>
+    <string name="nav_reports">التقارير</string>
+
+    <string name="action_add">إضافة</string>
+    <string name="action_add_expense">إضافة مصروف</string>
+    <string name="action_add_installment">إضافة قسط</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_record_payment">تسجيل دفعة</string>
+    <string name="action_undo_payment">إلغاء الدفعة</string>
+    <string name="action_export_csv">تصدير إلى CSV</string>
+    <string name="action_share_csv">مشاركة ملف CSV</string>
+    <string name="action_load_examples">إضافة أمثلة اختيارية</string>
+    <string name="action_remove_examples">حذف الأمثلة</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_prev_month">الشهر السابق</string>
+    <string name="action_next_month">الشهر التالي</string>
+    <string name="action_all">الكل</string>
+
+    <string name="home_total_income">إجمالي الدخل</string>
+    <string name="home_total_expenses">إجمالي المصروفات</string>
+    <string name="home_remaining_balance">المتبقي</string>
+    <string name="home_edit_income">تعديل الدخل الشهري</string>
+    <string name="home_expenses_by_category">المصروفات حسب التصنيف</string>
+    <string name="home_upcoming_and_overdue">الأقساط القريبة والمتأخرة</string>
+    <string name="home_local_storage_note">البيانات محفوظة محليًا على جهازك</string>
+    <string name="home_example_banner_title">توجد أمثلة تجريبية مضافة</string>
+    <string name="home_example_banner_subtitle">يمكنك حذف جميع الأمثلة في أي وقت بضغطة واحدة</string>
+
+    <string name="empty_expenses_title">لا توجد مصروفات لهذا الشهر</string>
+    <string name="empty_expenses_subtitle">ابدأ بتسجيل مصاريفك اليومية لمتابعة ميزانيتك بوضوح، أو أضف أمثلة اختيارية للتجربة.</string>
+    <string name="empty_installments_title">لا توجد أقساط مسجلة</string>
+    <string name="empty_installments_subtitle">سجّل التزاماتك وأقساطك لتتبع الدفعات القادمة والمتأخرة والرصيد المتبقي تلقائيًا.</string>
+    <string name="empty_reports_title">لا توجد بيانات كافية للتقارير</string>
+    <string name="empty_reports_subtitle">أضف مصروفات أو أقساط لعرض المقارنات الشهرية وتوزيع التصنيفات وتصدير CSV.</string>
+    <string name="empty_upcoming_title">لا توجد أقساط مستحقة قريبًا</string>
+    <string name="empty_upcoming_subtitle">جميع أقساطك القادمة مسددة أو لم تُضف أقساط بعد.</string>
+
+    <string name="expenses_search_hint">ابحث في المصروفات...</string>
+    <string name="expenses_recurring_badge">متكرر شهريًا</string>
+    <string name="expenses_recurring_paused">التكرار متوقف</string>
+    <string name="expenses_pause_recurring">إيقاف التكرار</string>
+    <string name="expenses_resume_recurring">تفعيل التكرار</string>
+
+    <string name="installment_paid">المدفوع</string>
+    <string name="installment_remaining">المتبقي</string>
+    <string name="installment_overdue">متأخر</string>
+    <string name="installment_due_soon">مستحق قريبًا</string>
+    <string name="installment_upcoming">قادم</string>
+    <string name="installment_completed">مكتمل</string>
+    <string name="installment_schedule_title">جدول مواعيد الدفعات القادمة</string>
+
+    <string name="reports_monthly_comparison">مقارنة المصروفات بين الشهور</string>
+    <string name="reports_category_summary">ملخص المصروفات حسب التصنيف</string>
+    <string name="reports_installments_summary">ملخص الأقساط الإجمالي</string>
+    <string name="reports_export_title">تصدير البيانات</string>
+    <string name="reports_export_subtitle">احفظ جميع المصروفات والأقساط والدفعات في ملف CSV متوافق مع Excel.</string>
+    <string name="reports_export_success">تم تصدير ملف CSV بنجاح</string>
+    <string name="reports_export_error">تعذّر تصدير ملف CSV</string>
+
+    <string name="dialog_delete_expense_title">حذف المصروف</string>
+    <string name="dialog_delete_expense_body">هل أنت متأكد من حذف هذا المصروف؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="dialog_delete_installment_title">حذف القسط</string>
+    <string name="dialog_delete_installment_body">سيتم حذف القسط وجميع مواعيد دفعاته المسجلة. هل تريد المتابعة؟</string>
+    <string name="dialog_delete_examples_title">حذف جميع الأمثلة</string>
+    <string name="dialog_delete_examples_body">سيتم حذف المصروفات والأقساط المضافة كأمثلة فقط، مع بقاء بياناتك الحقيقية كما هي.</string>
+
+    <string name="settings_title">الإعدادات والبيانات</string>
+    <string name="settings_currency">العملة</string>
+    <string name="settings_storage_title">حالة حفظ البيانات</string>
+    <string name="settings_storage_desc">يتم حفظ بياناتك محليًا على هذا الجهاز دون الحاجة إلى إنشاء حساب أو إدخال أي مفاتيح. تم تنظيم بنية التطبيق لدعم تسجيل الدخول والمزامنة السحابية مستقبلًا.</string>
+</resources>
